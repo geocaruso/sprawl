@@ -1,7 +1,7 @@
 library(ggplot2)
 
 # Input indices and variables ----
-X0<-read.csv("MSASprawl_all_fnc_Dec24.csv")
+X0<-read.csv("data/MSASprawl_all_fnc_Dec24.csv")
 X0$N76<-round(X0$Pop76/1000)
 X0$N92<-round(X0$Pop92/1000)
 X0$N16<-round(X0$Pop16/1000)
